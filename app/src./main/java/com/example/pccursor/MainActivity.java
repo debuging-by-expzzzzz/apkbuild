@@ -74,7 +74,7 @@ public class MainActivity extends Activity {
         int dpi = getResources().getDisplayMetrics().densityDpi;
         for (String pointer : POINTERS) {
             try {
-                int id = sys.getIdentifier(pointer, "drawable", "android");
+                int id = sys.getIdentifier(pointer + "_icon", "drawable", "android");
                 if (id == 0) { say(pointer + ": нет в системе"); continue; }
                 XmlResourceParser x = sys.getXml(id);
                 int type;
